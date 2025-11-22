@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perpustakaan - Demo</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Perpustakaan (PHP Native)</h1>
+
+
+<section class="card">
+<h2>Tambah / Edit Buku</h2>
+<form id="book-form">
+<input type="hidden" id="book-id">
+<div class="row"><input id="title" placeholder="Judul" required></div>
+<div class="row"><input id="author" placeholder="Penulis" required></div>
+<div class="row"><input id="year" placeholder="Tahun (YYYY)" type="number" required></div>
+<div class="row">
+<button type="submit">Simpan</button>
+<button type="button" id="reset">Reset</button>
+</div>
+</form>
+</section>
+
+
+<section class="card">
+<h2>Daftar Buku</h2>
+<table id="books-table">
+<thead><tr><th>ID</th><th>Judul</th><th>Penulis</th><th>Tahun</th><th>Aksi</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+
+<section class="card">
+    <h2>Peminjaman</h2>
+
+    <form id="loan-form">
+        <select id="loan-book"></select>
+        <input id="borrower" placeholder="Nama peminjam" required>
+        <button type="submit">Pinjam</button>
+    </form>
+
+    <h3>Daftar Peminjaman</h3>
+
+    <table id="loans-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Buku</th>
+                <th>Peminjam</th>
+                <th>Tanggal Pinjam</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</section>
+
+
+
+</div>
+
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
